@@ -2,7 +2,7 @@
 
 > **Languages:** [Русский](README.md) | **English** | [Українська](docs/README.uk.md) | [Беларуская](docs/README.be.md) | [Deutsch](docs/README.de.md) | [Español](docs/README.es.md)
 
-[![Version](https://img.shields.io/badge/version-1.0.0-brightgreen.svg)](https://github.com/geosub-m/LampaAutoplay)
+[![Version](https://img.shields.io/badge/version-1.1.0-brightgreen.svg)](https://github.com/geosub-m/LampaAutoplay)
 [![Platform](https://img.shields.io/badge/platform-Android%20TV%20%7C%20WebOS%20%7C%20Tizen%20%7C%20Web-blue.svg)](https://geosub-m.github.io/LampaAutoplay/en/)
 [![Plugin](https://img.shields.io/badge/Lampa-online__mod%20Autoplay-orange.svg)](https://geosub-m.github.io/LampaAutoplay/online_mod_autoplay.js)
 [![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-black.svg)](https://geosub-m.github.io/LampaAutoplay/en/)
@@ -28,6 +28,7 @@ Press **Watch** on any movie or TV show card → the plugin skips the right-hand
 ## Features
 
 - **True 1-click remote control playback** — built for Android TV Boxes and Smart TVs.
+- **Auto-press Watch on ADB / Deep Links** — optional mode for remote movie launches into Lampa (e.g., `adb shell am start -a android.intent.action.VIEW -d 'https://www.themoviedb.org/movie/597' -p top.rootu.lampa`): automatically presses **Watch** on the opened card and starts playback without interfering with manual catalog browsing.
 - **Instant Source menu bypass** — intercepts the Source selector and launches `online_mod` without flashing the popup.
 - **Universal balancer support** — works with all balancers inside `online_mod.js` (Filmix, HDRezka, Lumex, Collaps, Alloha, Kodik, Vibix, etc.).
 - **Zero back-button loops** — pressing **Back** in the player returns you to the Online Mod translation list without re-triggering autoplay, so you can easily switch audio tracks or balancers.
@@ -71,6 +72,7 @@ Go to **Settings** → **Online Mod Autoplay**:
 | Setting | Default | Description |
 | --- | --- | --- |
 | **Enable autoplay** | On | Master toggle for automatic Online Mod launch and first-item playback. |
+| **Auto-press Watch on card open** | Off | **Off**: wait for manual Watch press. **Deep links only (ADB / URL)**: auto-press Watch only when a card is opened via external/ADB link (e.g., TMDB URL), leaving normal browsing untouched. **Always**: auto-press Watch on every opened card. |
 | **Auto-enter single folder** | On | Automatically enters a single folder returned by a balancer before starting playback. |
 | **TV series: resume last viewed episode** | Off | Off: always plays the first list item. On: resumes the last watched episode for series. |
 | **Show toast on autoplay** | Off | Displays a brief notification toast when autoplay triggers. |
@@ -89,6 +91,9 @@ Go to **Settings** → **Online Mod Autoplay**:
 
 ### How do I open Trailers or Shots?
 Long-press **OK** on the **Watch** button to display the standard **Source** menu.
+
+### How do I auto-start playback when opening a movie via ADB or external link?
+In **Settings → Online Mod Autoplay**, set **Auto-press Watch on card open** to **Deep links only (ADB / URL)**. When you launch a movie via ADB (for example `adb shell am start -a android.intent.action.VIEW -d 'https://www.themoviedb.org/movie/597' -p top.rootu.lampa`), the plugin waits for Online Mod on the card, presses **Watch**, and plays the first translation immediately while keeping manual catalog browsing normal.
 
 ### Does plugin load order matter?
 No. You can install `online_mod_autoplay.js` before or after `online_mod.js`.

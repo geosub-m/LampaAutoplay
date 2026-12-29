@@ -13,6 +13,7 @@ Drücken Sie auf einer Filmkarte auf **Ansehen** → das Plugin überspringt das
 ## Funktionen
 
 - **Echte 1-Klick-Wiedergabe per TV-Fernbedienung** für Android TV Boxen und Smart TVs.
+- **Automatisches Drücken von „Ansehen“ bei ADB-/Deep-Links** — optionaler Modus für Remote-Starts (z. B. TMDB-Links per ADB in `top.rootu.lampa`), ohne das normale Stöbern im Katalog zu stören.
 - **Überspringt das Quellen-Menü** und startet `online_mod` direkt.
 - **Kompatibel mit allen Balancern in `online_mod.js`** (Filmix, HDRezka, Lumex, Collaps, Alloha usw.).
 - **Keine Endlosschleife beim Zurück-Drücken** — beim Beenden des Players kehren Sie normal zur Übersetzungsliste zurück.
@@ -46,6 +47,7 @@ Drücken Sie auf einer Filmkarte auf **Ansehen** → das Plugin überspringt das
 
 Unter **Einstellungen** → **Online Mod Autoplay**:
 - **Autoplay aktivieren** (Standard: Ein)
+- **„Ansehen“ auf Filmkarte automatisch drücken** (Standard: Aus — Modi: *Aus*, *Nur über Link (ADB / Deep Link)*, *Immer*)
 - **Einzelnen Ordner automatisch öffnen** (Standard: Ein)
 - **Serien: zuletzt gesehene Episode fortsetzen** (Standard: Aus)
 - **Benachrichtigung beim Start anzeigen** (Standard: Aus)

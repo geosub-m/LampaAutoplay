@@ -41,7 +41,7 @@
       "alternateName": "online_mod_autoplay.js",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Android TV, Google TV, LG WebOS, Samsung Tizen, Web",
-      "softwareVersion": "1.0.0",
+      "softwareVersion": "1.1.0",
       "inLanguage": "de",
       "description": "Kostenloses Lampa Autoplay Plugin für online_mod: Ein Klick auf Ansehen überspringt das Quellen-Menü, öffnet Online Mod, wählt die erste Tonspur und startet den Player.",
       "url": "https://geosub-m.github.io/LampaAutoplay/de/",
@@ -127,7 +127,7 @@
   <main class="wrap">
     <section class="hero">
       <div class="badge-row">
-        <span class="badge accent">v1.0.0</span>
+        <span class="badge accent">v1.1.0</span>
         <span class="badge">Android TV / WebOS / Tizen / Web</span>
         <span class="badge">Für online_mod.js</span>
       </div>
@@ -172,6 +172,10 @@
           <h3>Langer OK-Druck für Trailer &amp; Shots</h3>
           <p>Halten Sie OK auf „Ansehen“ gedrückt, um das reguläre Quellen-Menü zu öffnen.</p>
         </article>
+        <article class="card">
+          <h3>Auto-Start über ADB / Deep Link</h3>
+          <p>Optionaler Modus drückt beim Öffnen per externem/ADB-Link (z. B. TMDB) automatisch auf „Ansehen“, ohne das normale Stöbern zu stören.</p>
+        </article>
       </div>
     </section>
 
@@ -201,6 +205,11 @@
               <td><strong>Autoplay aktivieren</strong></td>
               <td>Ein</td>
               <td>Hauptschalter für den automatischen Start von Online Mod und dem ersten Eintrag.</td>
+            </tr>
+            <tr>
+              <td><strong>„Ansehen“ auf Filmkarte automatisch drücken</strong></td>
+              <td>Aus</td>
+              <td><strong>Aus</strong>: manuelles Drücken. <strong>Nur über Link (ADB / Deep Link)</strong>: nur bei externen/ADB-Links (z. B. TMDB). <strong>Immer</strong>: bei jeder geöffneten Karte.</td>
             </tr>
             <tr>
               <td><strong>Einzelnen Ordner automatisch öffnen</strong></td>

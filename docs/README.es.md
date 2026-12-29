@@ -13,6 +13,7 @@ Al pulsar **Ver (Watch)** en la ficha de una película o serie → el plugin omi
 ## Características principales
 
 - **Reproducción en 1 clic con el mando de Android TV / Smart TV.**
+- **Pulsación automática de «Ver» con ADB / Deep Links** — modo opcional para lanzamientos remotos (p. ej., enlaces de TMDB por ADB a `top.rootu.lampa`) sin afectar la navegación manual del catálogo.
 - **Omite el selector de fuentes** y abre `online_mod` directamente.
 - **Compatible con todos los balanceadores de `online_mod.js`** (Filmix, HDRezka, Lumex, Collaps, Alloha, etc.).
 - **Sin bucles al pulsar Atrás** — al salir del reproductor vuelves a la lista de traducciones para elegir otro audio o balanceador manualmente.
@@ -46,6 +47,7 @@ Al pulsar **Ver (Watch)** en la ficha de una película o serie → el plugin omi
 
 Ve a **Ajustes** → **Online Mod Autoplay**:
 - **Activar reproducción automática** (por defecto: Activado)
+- **Pulsar «Ver» automáticamente al abrir ficha** (por defecto: Desactivado — modos: *Desactivado*, *Solo enlaces externos (ADB / Deep Link)*, *Siempre*)
 - **Abrir carpeta única automáticamente** (por defecto: Activado)
 - **Series: reanudar último episodio visto** (por defecto: Desactivado)
 - **Mostrar notificación al iniciar** (por defecto: Desactivado)

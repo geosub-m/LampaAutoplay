@@ -41,7 +41,7 @@
       "alternateName": "online_mod_autoplay.js",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Android TV, Google TV, LG WebOS, Samsung Tizen, Web",
-      "softwareVersion": "1.0.0",
+      "softwareVersion": "1.1.0",
       "inLanguage": "ru",
       "description": "Бесплатный плагин автозапуска для Lampa (online_mod): при нажатии «Смотреть» сразу выбирает Онлайн Мод, первый перевод и запускает видео. Для Android TV Box, WebOS, Tizen и Web.",
       "url": "https://geosub-m.github.io/LampaAutoplay/",
@@ -110,6 +110,14 @@
         },
         {
           "@type": "Question",
+          "name": "Как включить автозапуск видео сразу при открытии ссылки через ADB?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "В Настройках → Автозапуск Онлайн Мод выберите для параметра «Автонажатие „Смотреть“ на карточке» режим «Только по ссылке (ADB / Deep Link)». При открытии карточки по ссылке (например, TMDB через ADB) плагин сам нажмёт «Смотреть» и запустит первый перевод, не мешая обычному просмотру каталога."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "На каких устройствах работает плагин?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -143,7 +151,7 @@
   <main class="wrap">
     <section class="hero">
       <div class="badge-row">
-        <span class="badge accent">v1.0.0</span>
+        <span class="badge accent">v1.1.0</span>
         <span class="badge">Android TV / WebOS / Tizen / Web</span>
         <span class="badge">Для online_mod.js</span>
       </div>
@@ -193,6 +201,10 @@
           <p>Если балансер вернул одну папку с фильмом, плагин сам зайдёт в неё и запустит видео. Если папок несколько — даст выбрать нужную.</p>
         </article>
         <article class="card">
+          <h3>Автозапуск по ADB / Deep Link</h3>
+          <p>Опциональный режим автоматически нажимает «Смотреть» при открытии фильма по внешней ссылке (например, TMDB через ADB), не мешая ручному просмотру каталога.</p>
+        </article>
+        <article class="card">
           <h3>Максимальная совместимость</h3>
           <p>Чистый ES5 без зависимостей: работает на Android TV Box, Google TV, LG WebOS, Samsung Tizen и в веб-версии Lampa.</p>
         </article>
@@ -227,6 +239,11 @@
               <td>Главный переключатель автоматического выбора Онлайн Мод и запуска первого перевода.</td>
             </tr>
             <tr>
+              <td><strong>Автонажатие «Смотреть» на карточке</strong></td>
+              <td>Выкл</td>
+              <td><strong>Выкл</strong> — ждёт нажатия «Смотреть». <strong>Только по ссылке (ADB / Deep Link)</strong> — автонажатие при открытии через ADB / внешнюю ссылку (TMDB). <strong>Всегда</strong> — на любой открытой карточке.</td>
+            </tr>
+            <tr>
               <td><strong>Автовыбор единственной папки</strong></td>
               <td>Вкл</td>
               <td>Если балансер нашёл ровно одну папку с фильмом, автоматически открывает её и включает первый перевод.</td>
@@ -259,6 +276,10 @@
       <details class="faq-item">
         <summary>Важен ли порядок установки online_mod.js и online_mod_autoplay.js?</summary>
         <p>Нет, плагин корректно работает при любом порядке добавления в расширения Lampa.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Как включить автозапуск видео сразу при открытии ссылки через ADB?</summary>
+        <p>В <strong>Настройки → Автозапуск Онлайн Мод</strong> переключите <strong>«Автонажатие „Смотреть“ на карточке»</strong> в режим <strong>«Только по ссылке (ADB / Deep Link)»</strong>. При отправке ссылки в Lampa (например, <code>https://www.themoviedb.org/movie/597</code> через ADB) плагин сам нажмёт «Смотреть», откроет Онлайн Мод и включит первый перевод, не мешая обычному просмотру каталога.</p>
       </details>
       <details class="faq-item">
         <summary>На каких устройствах работает плагин?</summary>

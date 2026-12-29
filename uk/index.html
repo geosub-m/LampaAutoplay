@@ -41,7 +41,7 @@
       "alternateName": "online_mod_autoplay.js",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Android TV, Google TV, LG WebOS, Samsung Tizen, Web",
-      "softwareVersion": "1.0.0",
+      "softwareVersion": "1.1.0",
       "inLanguage": "uk",
       "description": "Безкоштовний плагін автозапуску для Lampa (online_mod): натисніть «Дивитися» — автоматично відкриває Онлайн Мод, перший переклад і плеєр. Для Android TV Box, WebOS, Tizen та Web.",
       "url": "https://geosub-m.github.io/LampaAutoplay/uk/",
@@ -135,7 +135,7 @@
   <main class="wrap">
     <section class="hero">
       <div class="badge-row">
-        <span class="badge accent">v1.0.0</span>
+        <span class="badge accent">v1.1.0</span>
         <span class="badge">Android TV / WebOS / Tizen / Web</span>
         <span class="badge">Для online_mod.js</span>
       </div>
@@ -185,6 +185,10 @@
           <p>Якщо балансер повернув одну папку, плагін автоматично відкриє її та запустить перший переклад.</p>
         </article>
         <article class="card">
+          <h3>Автозапуск за ADB / Deep Link</h3>
+          <p>Опційний режим автоматично натискає «Дивитися» при відкритті фільму за зовнішнім посиланням (наприклад, TMDB через ADB), не заважаючи ручному перегляду каталогу.</p>
+        </article>
+        <article class="card">
           <h3>Повна сумісність (ES5)</h3>
           <p>Працює на Android TV Box, Google TV, LG WebOS, Samsung Tizen та у браузері.</p>
         </article>
@@ -217,6 +221,11 @@
               <td><strong>Увімкнути автозапуск</strong></td>
               <td>Увімк</td>
               <td>Головний перемикач автоматичного вибору Онлайн Мод і запуску першого перекладу.</td>
+            </tr>
+            <tr>
+              <td><strong>Автонатискання «Дивитися» на картці</strong></td>
+              <td>Вимк</td>
+              <td><strong>Вимк</strong> — чекає натискання. <strong>Тільки за посиланням (ADB / Deep Link)</strong> — автонатискання лише при відкритті через ADB / зовнішнє посилання (TMDB). <strong>Завжди</strong> — на будь-якій картці.</td>
             </tr>
             <tr>
               <td><strong>Автовибір єдиної папки</strong></td>

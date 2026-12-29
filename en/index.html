@@ -41,7 +41,7 @@
       "alternateName": "online_mod_autoplay.js",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Android TV, Google TV, LG WebOS, Samsung Tizen, Web",
-      "softwareVersion": "1.0.0",
+      "softwareVersion": "1.1.0",
       "inLanguage": "en",
       "description": "Free Lampa autoplay plugin for online_mod: press Watch to skip the Source menu, open Online Mod, pick the first translation, and start playback on Android TV, WebOS, Tizen & Web.",
       "url": "https://geosub-m.github.io/LampaAutoplay/en/",
@@ -110,6 +110,14 @@
         },
         {
           "@type": "Question",
+          "name": "How do I auto-start playback when opening a movie via ADB or deep link?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In Settings → Online Mod Autoplay, set Auto-press Watch on card open to Deep links only (ADB / URL). External launches (such as TMDB URLs via ADB) will automatically press Watch and start playback while leaving normal browsing untouched."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Which devices are supported?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -143,7 +151,7 @@
   <main class="wrap">
     <section class="hero">
       <div class="badge-row">
-        <span class="badge accent">v1.0.0</span>
+        <span class="badge accent">v1.1.0</span>
         <span class="badge">Android TV / WebOS / Tizen / Web</span>
         <span class="badge">For online_mod.js</span>
       </div>
@@ -193,6 +201,10 @@
           <p>Automatically enters a single matching folder returned by a balancer and plays the first stream; lets you choose if multiple folders match.</p>
         </article>
         <article class="card">
+          <h3>ADB &amp; Deep Link Auto-Watch</h3>
+          <p>Optional mode automatically presses Watch when a card opens via external/ADB link (e.g., TMDB URL), leaving manual catalog browsing untouched.</p>
+        </article>
+        <article class="card">
           <h3>Universal ES5 Compatibility</h3>
           <p>Zero external dependencies — runs smoothly on older Android TV WebViews, Google TV, LG WebOS, Samsung Tizen, and browsers.</p>
         </article>
@@ -227,6 +239,11 @@
               <td>Master toggle for automatic Online Mod launch and first-item playback.</td>
             </tr>
             <tr>
+              <td><strong>Auto-press Watch on card open</strong></td>
+              <td>Off</td>
+              <td><strong>Off</strong>: manual Watch press. <strong>Deep links only (ADB / URL)</strong>: auto-press Watch on external/ADB links (e.g., TMDB). <strong>Always</strong>: auto-press Watch on every card.</td>
+            </tr>
+            <tr>
               <td><strong>Auto-enter single folder</strong></td>
               <td>On</td>
               <td>Automatically enters a single matching folder returned by a balancer and plays the first translation.</td>
@@ -259,6 +276,10 @@
       <details class="faq-item">
         <summary>Does plugin installation order matter?</summary>
         <p>No. online_mod_autoplay.js works whether it is loaded before or after online_mod.js.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How do I auto-start playback when opening a movie via ADB or deep link?</summary>
+        <p>In <strong>Settings → Online Mod Autoplay</strong>, set <strong>Auto-press Watch on card open</strong> to <strong>Deep links only (ADB / URL)</strong>. External launches (such as TMDB links sent via ADB) will automatically press Watch and launch Online Mod playback without affecting normal browsing.</p>
       </details>
       <details class="faq-item">
         <summary>Which devices are supported?</summary>

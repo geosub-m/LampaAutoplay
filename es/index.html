@@ -41,7 +41,7 @@
       "alternateName": "online_mod_autoplay.js",
       "applicationCategory": "MultimediaApplication",
       "operatingSystem": "Android TV, Google TV, LG WebOS, Samsung Tizen, Web",
-      "softwareVersion": "1.0.0",
+      "softwareVersion": "1.1.0",
       "inLanguage": "es",
       "description": "Plugin gratuito de reproducción automática para Lampa (online_mod): pulsa Ver para omitir el menú de fuentes, abrir Online Mod, elegir el primer audio y reproducir al instante.",
       "url": "https://geosub-m.github.io/LampaAutoplay/es/",
@@ -127,7 +127,7 @@
   <main class="wrap">
     <section class="hero">
       <div class="badge-row">
-        <span class="badge accent">v1.0.0</span>
+        <span class="badge accent">v1.1.0</span>
         <span class="badge">Android TV / WebOS / Tizen / Web</span>
         <span class="badge">Para online_mod.js</span>
       </div>
@@ -172,6 +172,10 @@
           <h3>Pulsación larga en OK para Tráilers</h3>
           <p>Mantén pulsado OK en «Ver» para abrir el menú normal de fuentes (Tráilers, Shots, etc.).</p>
         </article>
+        <article class="card">
+          <h3>Auto-inicio con ADB / Deep Link</h3>
+          <p>Modo opcional que pulsa «Ver» automáticamente al abrir enlaces externos o ADB (p. ej., TMDB) sin afectar la navegación normal.</p>
+        </article>
       </div>
     </section>
 
@@ -201,6 +205,11 @@
               <td><strong>Activar reproducción automática</strong></td>
               <td>Activado</td>
               <td>Interruptor principal para abrir Online Mod y reproducir la primera opción.</td>
+            </tr>
+            <tr>
+              <td><strong>Pulsar «Ver» automáticamente al abrir ficha</strong></td>
+              <td>Desactivado</td>
+              <td><strong>Desactivado</strong>: pulsación manual. <strong>Solo enlaces externos (ADB / Deep Link)</strong>: solo al abrir por ADB / URL (TMDB). <strong>Siempre</strong>: al abrir cualquier ficha.</td>
             </tr>
             <tr>
               <td><strong>Abrir carpeta única automáticamente</strong></td>
