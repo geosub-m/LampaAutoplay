@@ -20,4 +20,13 @@
 
 1. Убедитесь, что плагин **Онлайн Мод** (`online_mod.js`) уже установлен в Lampa.
 2. Откройте в Lampa: **Настройки** → **Расширения** → **Добавить плагин**.
-3. Введите ссылку на `online_mod_autoplay.js` и перезагрузите Lampa.
+3. Вставьте ссылку на плагин:
+   - Через jsDelivr (работает сразу):
+     ```
+     https://cdn.jsdelivr.net/gh/geosub-m/LampaAutoplay@main/online_mod_autoplay.js
+     ```
+   - Через GitHub Pages (если включён Pages для ветки `main`):
+     ```
+     https://geosub-m.github.io/LampaAutoplay/online_mod_autoplay.js
+     ```
+4. Перезагрузите Lampa.
