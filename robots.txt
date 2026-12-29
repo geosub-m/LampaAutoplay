@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://geosub-m.github.io/LampaAutoplay/sitemap.xml
