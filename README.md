@@ -3,6 +3,7 @@
 > **Языки / Languages:** **Русский** | [English](README.en.md) | [Українська](docs/README.uk.md) | [Беларуская](docs/README.be.md) | [Deutsch](docs/README.de.md) | [Español](docs/README.es.md)
 
 [![Version](https://img.shields.io/badge/version-1.1.0-brightgreen.svg)](https://github.com/geosub-m/LampaAutoplay)
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Android%20TV%20%7C%20WebOS%20%7C%20Tizen%20%7C%20Web-blue.svg)](https://geosub-m.github.io/LampaAutoplay/)
 [![Plugin](https://img.shields.io/badge/Lampa-online__mod%20Autoplay-orange.svg)](https://geosub-m.github.io/LampaAutoplay/online_mod_autoplay.js)
 [![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-black.svg)](https://geosub-m.github.io/LampaAutoplay/)
@@ -108,10 +109,28 @@
 
 ---
 
+## Структура проекта
+
+```text
+.
+├── online_mod_autoplay.js   # Основной плагин (чистый ES5, без зависимостей)
+├── README.md                # Документация на русском языке
+├── README.en.md             # Документация на английском языке
+├── docs/                    # Переводы README (UK, BE, DE, ES)
+├── index.html, en/..es/     # Сайт документации на GitHub Pages
+├── assets/                  # Стили и скрипты сайта документации
+├── CHANGELOG.md             # История версий и изменений
+└── LICENSE                  # Лицензия MIT
+```
+
+## История изменений
+
+Подробный список изменений по версиям доступен в [CHANGELOG.md](CHANGELOG.md).
+
 ## Ключевые слова и совместимость
 
 Совместимо с: **Lampa**, **Lampa Android TV Box**, **Lampa Smart TV**, **online_mod.js**, **Filmix**, **HDRezka**, **Lumex**, **Collaps**, **Alloha**, **Vibix**, **RedHeadSound**, **Android TV**, **Google TV**, **LG WebOS**, **Samsung Tizen**.
 
 ## Лицензия
 
-Свободное использование и модификация для личного пользования. Pull Request и Issue приветствуются на [GitHub](https://github.com/geosub-m/LampaAutoplay).
+Распространяется по лицензии [MIT](LICENSE). Pull Request и Issue приветствуются на [GitHub](https://github.com/geosub-m/LampaAutoplay).

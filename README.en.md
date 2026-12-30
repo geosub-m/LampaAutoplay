@@ -3,6 +3,7 @@
 > **Languages:** [Русский](README.md) | **English** | [Українська](docs/README.uk.md) | [Беларуская](docs/README.be.md) | [Deutsch](docs/README.de.md) | [Español](docs/README.es.md)
 
 [![Version](https://img.shields.io/badge/version-1.1.0-brightgreen.svg)](https://github.com/geosub-m/LampaAutoplay)
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Android%20TV%20%7C%20WebOS%20%7C%20Tizen%20%7C%20Web-blue.svg)](https://geosub-m.github.io/LampaAutoplay/en/)
 [![Plugin](https://img.shields.io/badge/Lampa-online__mod%20Autoplay-orange.svg)](https://geosub-m.github.io/LampaAutoplay/online_mod_autoplay.js)
 [![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-black.svg)](https://geosub-m.github.io/LampaAutoplay/en/)
@@ -100,3 +101,27 @@ No. You can install `online_mod_autoplay.js` before or after `online_mod.js`.
 
 ### What happens if the current balancer has no results?
 Autoplay disarms cleanly for that session so you can switch to another balancer manually without unexpected playback triggers.
+
+---
+
+## Project Structure
+
+```text
+.
+├── online_mod_autoplay.js   # Main plugin (pure ES5, zero dependencies)
+├── README.md                # Russian documentation
+├── README.en.md             # English documentation
+├── docs/                    # Translated READMEs (UK, BE, DE, ES)
+├── index.html, en/..es/     # GitHub Pages documentation site
+├── assets/                  # Documentation site styles and scripts
+├── CHANGELOG.md             # Release history
+└── LICENSE                  # MIT License
+```
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md) for the full release history.
+
+## License
+
+Licensed under the [MIT License](LICENSE). Pull requests and issues are welcome on [GitHub](https://github.com/geosub-m/LampaAutoplay).
